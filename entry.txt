@@ -1,0 +1,1 @@
+Mercury is in retrograde, but so is your sprint: today a variable you named 'temp' in 2019 becomes load-bearing in production.
